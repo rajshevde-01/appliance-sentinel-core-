@@ -1,0 +1,15 @@
+targets:
+  - ip: "192.168.1.50"
+    type: "zyxel"
+    label: "Branch-FW-01"
+  - ip: "10.0.5.20"
+    type: "zoho"
+    label: "HelpDesk-Server"
+
+log_paths:
+  - "/var/log/manageengine/access.log"
+  - "/opt/ManageEngine/ServiceDesk/logs/access_log.txt"
+
+thresholds:
+  max_retries: 3
+  timeout: 5
